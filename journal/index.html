@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journal de route - Séb Nomade</title>
+<meta name="description" content="Le journal de route du voyage à vélo de Séb Nomade, jour après jour : étapes, photos et récits.">
+<meta name="theme-color" content="#F7F0E4">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/">Séb Nomade</a>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="/#voyage">Voyage</a></li>
+        <li><a href="/journal/" aria-current="page">Journal</a></li>
+        <li><a href="/galerie/">Photos</a></li>
+        <li><a href="/#savoir-faire">Savoir-faire</a></li>
+        <li><a class="cta" href="/galerie/#soutien">Soutenir le voyage</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+  <div class="wrap page-head">
+    <p class="kicker">Carnet de route</p>
+    <h1>Journal de route</h1>
+    <p>Un jour après l'autre, du plus récent au plus ancien. Pour retrouver les photos par thème, ouvre la <a href="/galerie/">galerie</a>.</p>
+<!-- DAYNAV:START -->
+    <nav class="day-nav" aria-label="Aller à un jour">
+      <a class="chip" href="#jour-3">Jour 3</a>
+      <a class="chip" href="#jour-2">Jour 2</a>
+      <a class="chip" href="#jour-1">Jour 1</a>
+    </nav>
+<!-- DAYNAV:END -->
+  </div>
+
+  <!--
+    Le script Python générera une section .day par jour, du plus récent au plus ancien,
+    à partir des dates des photos et du fichier texte AAAA-MM-JJ.txt (facultatif).
+  -->
+  <div class="wrap days">
+    <!-- DAYS:START -->
+    <section class="day" id="jour-3">
+      <div class="info">
+        <h2>Jour 3</h2>
+        <p>[DATE]</p>
+        <p class="route">[DÉPART] → [ARRIVÉE]</p>
+        <p>Distance : [KM]</p>
+      </div>
+      <div class="body">
+        <p class="text">[Texte du jour, facultatif : quelques lignes écrites depuis le téléphone.]</p>
+        <div class="shots">
+          <div class="ph" role="img" aria-label="Photo à venir : paysage">Paysage</div>
+          <div class="ph" role="img" aria-label="Photo à venir : route">Route</div>
+          <div class="ph" role="img" aria-label="Photo à venir : bivouac">Bivouac</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="day" id="jour-2">
+      <div class="info">
+        <h2>Jour 2</h2>
+        <p>[DATE]</p>
+        <p class="route">[DÉPART] → [ARRIVÉE]</p>
+        <p>Distance : [KM]</p>
+      </div>
+      <div class="body">
+        <p class="text">[Texte du jour, facultatif.]</p>
+        <div class="shots">
+          <div class="ph" role="img" aria-label="Photo à venir : route">Route</div>
+          <div class="ph" role="img" aria-label="Photo à venir : réchaud">Réchaud</div>
+          <div class="ph" role="img" aria-label="Photo à venir : vélo">Vélo</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="day" id="jour-1">
+      <div class="info">
+        <h2>Jour 1</h2>
+        <p>[DATE]</p>
+        <p class="route">[DÉPART] → [ARRIVÉE]</p>
+        <p>Distance : [KM]</p>
+      </div>
+      <div class="body">
+        <p class="text">[Texte du jour, facultatif.]</p>
+        <div class="shots">
+          <div class="ph" role="img" aria-label="Photo à venir : départ">Départ</div>
+          <div class="ph" role="img" aria-label="Photo à venir : paysage">Paysage</div>
+          <div class="ph" role="img" aria-label="Photo à venir : bivouac">Bivouac</div>
+        </div>
+      </div>
+    </section>
+    <!-- DAYS:END -->
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© Séb Nomade · Photos : tous droits réservés</span>
+    <span>TikTok [@TON_COMPTE] · [TON E-MAIL]</span>
+  </div>
+</footer>
+</body>
+</html>

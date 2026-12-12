@@ -1,0 +1,29 @@
+SITE VITRINE SÉB NOMADE - version 1 (pages statiques)
+
+CONTENU
+  index.html            accueil
+  galerie/index.html    galerie avec filtres par thème
+  journal/index.html    journal de route, un jour après l'autre
+  css/style.css         tout le style (responsive : téléphone, tablette, ordinateur)
+  js/galerie.js         filtres de la galerie (sans JavaScript, toutes les photos restent visibles)
+  fonts/                polices Fraunces et DM Sans, hébergées sur le site (licence SIL OFL)
+  img/                  signature et icône du site (favicon)
+
+À REMPLIR (cherche "À REMPLIR" et les crochets [ ] dans les fichiers)
+  - [DATE À COMPLÉTER], [ITINÉRAIRE À COMPLÉTER]  (index.html)
+  - [TON E-MAIL], [@TON_COMPTE] et le lien TikTok  (index.html, galerie, journal)
+  - le lien "Voir mes notes et pense-bêtes Linux"  (index.html)
+  - [SERVICE D'IMPRESSION À CHOISIR] et les liens "Acheter un tirage" / "Faire un don"  (galerie/index.html)
+  - mailto:ton-adresse@example.com  (index.html, bouton "Me contacter")
+
+ESSAYER EN LOCAL (depuis ce dossier)
+  python3 -m http.server 8000
+  puis ouvrir http://localhost:8000
+  (les chemins commencent par "/" : le site doit être à la racine de son adresse,
+   donc ouvrir directement le fichier index.html ne donne pas le bon rendu)
+
+LA SUITE
+  Les cases grises "Photo" sont des emplacements. Le script Python de la semaine 3
+  les remplacera par les vraies photos (en plusieurs tailles, sans GPS) et générera
+  les sections du journal. Un exemple du code produit est en commentaire dans
+  galerie/index.html et journal/index.html.

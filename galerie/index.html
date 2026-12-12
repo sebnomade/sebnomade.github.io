@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photos - Séb Nomade</title>
+<meta name="description" content="Les photos du voyage à vélo de Séb Nomade, classées par thème : bivouac, réchaud, paysage, route, vélo.">
+<meta name="theme-color" content="#F7F0E4">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/">Séb Nomade</a>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="/#voyage">Voyage</a></li>
+        <li><a href="/journal/">Journal</a></li>
+        <li><a href="/galerie/" aria-current="page">Photos</a></li>
+        <li><a href="/#savoir-faire">Savoir-faire</a></li>
+        <li><a class="cta" href="#soutien">Soutenir le voyage</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+  <div class="wrap page-head">
+    <p class="kicker">Galerie</p>
+    <h1>Photos</h1>
+    <p>Toutes les photos du voyage, classées par thème. Pour les voir dans l'ordre où je les ai prises, ouvre le <a href="/journal/">journal de route</a>.</p>
+  </div>
+
+  <!-- Les filtres sont masqués tant que le JavaScript n'a pas démarré -->
+  <div class="wrap filters-bar" hidden>
+    <div class="filters" id="filters" role="group" aria-label="Filtrer par thème">
+      <button type="button" class="chip" data-filter="tous" aria-pressed="true">Tous</button>
+      <button type="button" class="chip" data-filter="bivouac" aria-pressed="false">Bivouac</button>
+      <button type="button" class="chip" data-filter="rechaud" aria-pressed="false">Réchaud</button>
+      <button type="button" class="chip" data-filter="paysage" aria-pressed="false">Paysage</button>
+      <button type="button" class="chip" data-filter="route" aria-pressed="false">Route</button>
+      <button type="button" class="chip" data-filter="velo" aria-pressed="false">Vélo</button>
+    </div>
+    <p class="count" id="count" aria-live="polite"><!-- COUNT:START -->9 photos<!-- COUNT:END --></p>
+  </div>
+
+  <!--
+    Exemple de ce que le script Python générera pour chaque photo :
+    <figure class="tile" data-theme="bivouac" data-day="2">
+      <img src="/photos/2027-03-14-bivouac-01-800.webp" srcset="... 400w, ... 800w, ... 1600w"
+           sizes="(min-width: 700px) 33vw, 100vw" width="800" height="600" loading="lazy" alt="Bivouac, jour 2">
+      <figcaption><span>Bivouac</span><span>Jour 2</span></figcaption>
+    </figure>
+  -->
+  <div class="wrap grid">
+    <!-- TILES:START -->
+    <figure class="tile" data-theme="paysage" data-day="1"><div class="ph" role="img" aria-label="Photo à venir : paysage">Photo</div><figcaption><span>Paysage</span><span>Jour 1</span></figcaption></figure>
+    <figure class="tile" data-theme="bivouac" data-day="1"><div class="ph" role="img" aria-label="Photo à venir : bivouac">Photo</div><figcaption><span>Bivouac</span><span>Jour 1</span></figcaption></figure>
+    <figure class="tile" data-theme="route" data-day="2"><div class="ph" role="img" aria-label="Photo à venir : route">Photo</div><figcaption><span>Route</span><span>Jour 2</span></figcaption></figure>
+    <figure class="tile" data-theme="rechaud" data-day="2"><div class="ph" role="img" aria-label="Photo à venir : réchaud">Photo</div><figcaption><span>Réchaud</span><span>Jour 2</span></figcaption></figure>
+    <figure class="tile" data-theme="velo" data-day="2"><div class="ph" role="img" aria-label="Photo à venir : vélo">Photo</div><figcaption><span>Vélo</span><span>Jour 2</span></figcaption></figure>
+    <figure class="tile" data-theme="paysage" data-day="3"><div class="ph" role="img" aria-label="Photo à venir : paysage">Photo</div><figcaption><span>Paysage</span><span>Jour 3</span></figcaption></figure>
+    <figure class="tile" data-theme="bivouac" data-day="3"><div class="ph" role="img" aria-label="Photo à venir : bivouac">Photo</div><figcaption><span>Bivouac</span><span>Jour 3</span></figcaption></figure>
+    <figure class="tile" data-theme="route" data-day="3"><div class="ph" role="img" aria-label="Photo à venir : route">Photo</div><figcaption><span>Route</span><span>Jour 3</span></figcaption></figure>
+    <figure class="tile" data-theme="rechaud" data-day="3"><div class="ph" role="img" aria-label="Photo à venir : réchaud">Photo</div><figcaption><span>Réchaud</span><span>Jour 3</span></figcaption></figure>
+    <!-- TILES:END -->
+  </div>
+
+  <section class="band" id="soutien">
+    <div class="wrap cards-row">
+      <article class="card">
+        <h2>Une photo à accrocher chez toi ?</h2>
+        <p>Les tirages sont imprimés et envoyés directement chez toi par [SERVICE D'IMPRESSION À CHOISIR].</p>
+        <!-- À REMPLIR : lien de la boutique -->
+        <a class="btn btn-primary" href="#">Acheter un tirage</a>
+      </article>
+      <article class="card">
+        <h2>Soutenir le voyage</h2>
+        <p>Un don aide à payer la nourriture, le matériel et les réparations en route.</p>
+        <!-- À REMPLIR : lien de don -->
+        <a class="btn btn-outline" href="#">Faire un don</a>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© Séb Nomade · Photos : tous droits réservés</span>
+    <span>TikTok [@TON_COMPTE] · [TON E-MAIL]</span>
+  </div>
+</footer>
+<script src="/js/galerie.js" defer></script>
+</body>
+</html>
