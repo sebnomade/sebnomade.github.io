@@ -1,37 +1,54 @@
-/* Filtres de la galerie : sans JavaScript, toutes les photos restent visibles. */
+/* Galerie : filtres par thème et bouton « Voir plus ». Sans JavaScript, toutes les photos restent visibles. */
 (function () {
+  var PAGE = 30;
   var bar = document.getElementById("filters");
   var count = document.getElementById("count");
+  var more = document.getElementById("more");
   var tiles = Array.prototype.slice.call(document.querySelectorAll(".tile"));
   if (!bar || !count || !tiles.length) return;
 
   var buttons = Array.prototype.slice.call(bar.querySelectorAll("[data-filter]"));
   var valid = buttons.map(function (b) { return b.getAttribute("data-filter"); });
+  var filter = "tous";
+  var limit = PAGE;
 
-  function apply(filter) {
-    var n = 0;
+  function render() {
+    var total = 0, shown = 0;
     tiles.forEach(function (t) {
-      var show = filter === "tous" || t.getAttribute("data-theme") === filter;
+      var match = filter === "tous" || t.getAttribute("data-theme") === filter;
+      var show = false;
+      if (match) {
+        total += 1;
+        if (shown < limit) { shown += 1; show = true; }
+      }
       t.hidden = !show;
-      if (show) n += 1;
     });
     buttons.forEach(function (b) {
       b.setAttribute("aria-pressed", String(b.getAttribute("data-filter") === filter));
     });
-    count.textContent = n + (n > 1 ? " photos" : " photo");
+    count.textContent = (shown < total ? shown + " sur " + total : total) + (total > 1 ? " photos" : " photo");
+    if (more) {
+      more.parentNode.hidden = shown >= total;
+      more.textContent = "Voir plus de photos (" + Math.min(PAGE, total - shown) + ")";
+    }
   }
 
   buttons.forEach(function (b) {
     b.addEventListener("click", function () {
-      var f = b.getAttribute("data-filter");
-      apply(f);
+      filter = b.getAttribute("data-filter");
+      limit = PAGE;
+      render();
       if (window.history && history.replaceState) {
-        history.replaceState(null, "", f === "tous" ? location.pathname : "#" + f);
+        history.replaceState(null, "", filter === "tous" ? location.pathname : "#" + filter);
       }
     });
   });
+  if (more) {
+    more.addEventListener("click", function () { limit += PAGE; render(); });
+  }
 
   bar.parentNode.hidden = false; /* les filtres n'apparaissent que si le script tourne */
   var wanted = location.hash.slice(1);
-  apply(valid.indexOf(wanted) > -1 ? wanted : "tous");
+  if (valid.indexOf(wanted) > -1) filter = wanted;
+  render();
 })();
